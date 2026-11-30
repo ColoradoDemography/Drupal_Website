@@ -237,6 +237,7 @@ if(muni == '39855'){cty_n = '123'};
 if(muni == '39965'){cty_n = '115'};
 if(muni == '40185'){cty_n = '123'};
 if(muni == '40515'){cty_n = '123'};
+if(muni == '40550'){cty_n = '117'};
 if(muni == '40570'){cty_n = '071'};
 if(muni == '40790'){cty_n = '039'};
 if(muni == '41010'){cty_n = '017'};
@@ -557,7 +558,7 @@ if(cdp == '29845'){cty = '105'};
 if(cdp == '58758'){cty = '107'};
 if(cdp == '17150'){cty = '117'};
 if(cdp == '35400'){cty = '117'};
-if(cdp == '40550'){cty = '117'};
+//if(cdp == '40550'){cty = '117'};
 if(cdp == '20605'){cty = '119'};
 if(cdp == '27095'){cty = '119'};
 if(cdp == '30890'){cty = '119'};
@@ -879,6 +880,7 @@ function muniName(muni){
 	if(muni == 39965){name = 'Julesburg'};
 	if(muni == 40185){name = 'Keenesburg'};
 	if(muni == 40515){name = 'Kersey'};
+	if(muni == 40550){name = 'Keystone'};
 	if(muni == 40570){name = 'Kim'};
 	if(muni == 40790){name = 'Kiowa'};
 	if(muni == 41010){name = 'Kit Carson'};
@@ -1235,6 +1237,7 @@ function muniNum(name) {
 	if(name2 == 'Julesburg'){num = 39965};
 	if(name2 == 'Keenesburg'){num = 40185};
 	if(name2 == 'Kersey'){num = 40515};
+	if(name2 == 'Keystone'){num = 40550};
 	if(name2 == 'Kim'){num = 40570};
 	if(name2 == 'Kiowa'){num = 40790};
 	if(name2 == 'Kit Carson'){num = 41010};
@@ -1476,7 +1479,7 @@ function cdpName(cdp){
 	if(cdp == 39745){name = 'Joes CDP'};
 	if(cdp == 39800){name = 'Johnson Village CDP'};
 	if(cdp == 40377){name = 'Ken Caryl CDP'};
-	if(cdp == 40550){name = 'Keystone CDP'};
+	//if(cdp == 40550){name = 'Keystone CDP'};
 	if(cdp == 40900){name = 'Kirk CDP'};
 	if(cdp == 41065){name = 'Kittredge CDP'};
 	if(cdp == 42000){name = 'Laird CDP'};
@@ -1913,6 +1916,7 @@ var ctymuni = [{'location' : 'Aguilar', 'fips' : '07100760'}, {'location' : 'Akr
 		{'location' : 'Iliff', 'fips' : '07538590'}, {'location' : 'Jamestown', 'fips' : '01339195'},
 		{'location' : 'Johnstown', 'fips' : '06939855'}, {'location' : 'Julesburg', 'fips' : '11539965'},
 		{'location' : 'Keenesburg', 'fips' : '12340185'}, {'location' : 'Kersey', 'fips' : '12340515'},
+			   {'location' : 'Keystone', 'fips' : '11740550'},
 		{'location' : 'Kim', 'fips' : '07140570'}, {'location' : 'Kiowa', 'fips' : '03940790'},
 		{'location' : 'Kit Carson', 'fips' : '01741010'}, {'location' : 'Kremmling', 'fips' : '04941560'},
 		{'location' : 'Lafayette', 'fips' : '01341835'}, {'location' : 'La Jara', 'fips' : '02142055'},
