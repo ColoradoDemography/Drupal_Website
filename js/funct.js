@@ -7868,6 +7868,12 @@ function genHOUSEDASH(geotype,fips,plName,yrvalue) {
 //Promise
 d3.json(huURL).then(data => {
 
+	//Multi-county places return one row per county part plus a total row (countyfips 999); keep only the total
+	if(geotype == 'municipality'){
+		var multiPlaces = new Set(data.filter(o => +o.countyfips === 999).map(o => o.placefips));
+		data = data.filter(o => !multiPlaces.has(o.placefips) || +o.countyfips === 999);
+	}
+
 	var baseData = [];
 	data.forEach(obj => {
 		baseData.push({
